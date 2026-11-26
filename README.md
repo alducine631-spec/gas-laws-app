@@ -3,7 +3,7 @@
 Aplicación móvil Android desarrollada bajo principios profesionales de Ingeniería de Software (**Clean Architecture**, **SOLID**, **ISO/IEC 25010** e **ISO/IEC/IEEE 29119**) para resolver y simular problemas de las **leyes de los gases ideales** y la **ecuación de estado de Van der Waals** para gases reales.
 
 > **Institución:** Universidad Veracruzana — Facultad de Ciencias Químicas  
-> **Tecnología móvil:** Flutter `3.50.1` + Dart `3.14.0` (Android nativo, sin React / React Native)
+> **Tecnología móvil:** Flutter `3.50.1` + Dart `3.14.0` 
 
 ---
 
